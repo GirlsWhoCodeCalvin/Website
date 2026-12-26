@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400..700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation -->
+    <!-- Menu links target the section IDs below. Keep these links and the footer links in sync when sections change. -->
     <nav class="navbar">
         <div class="container">
             <div class="nav-wrapper">
@@ -36,12 +36,14 @@
     <section id="home" class="hero ombre">
         <div class="container hero-layout">
             <div class="hero-content">
+                <!-- When editing these phrases, update the accessible label and each phrase's character count (--n). -->
                 <h1 class="hero-title" aria-label="Hello, world. Welcome to GWC. You belong here.">
                     <span class="type" style="--n: 13ch; animation-delay: 0s;" aria-hidden="true">Hello, world.</span>
                     <span class="type" style="--n: 15ch; animation-delay: 6s;" aria-hidden="true">Welcome to GWC.</span>
                     <span class="type" style="--n: 16ch; animation-delay: 12s;" aria-hidden="true">You belong here.</span>
                 </h1>
                 <p class="hero-description">A community for women in tech at Calvin. Beginners welcome.</p>
+                <!-- The interest-form URL is also used in the header and Get involved section. -->
                 <div class="hero-buttons">
                     <a href="https://forms.gle/5kvFtvhfkZ2du5wGA" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Join our community <span aria-hidden="true">&rarr;</span></a>
                     <a href="https://docs.google.com/forms/d/e/1FAIpQLSfftr6dTiuZcfCXusJnc1z7BMowmmhdTu2SxmAebA8ToCRY6g/viewform" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Mentorship form <span aria-hidden="true">&rarr;</span></a>
@@ -56,19 +58,35 @@
                 <img src="assets/GWC_Calvin_Logo.png" alt="Girls Who Code Calvin College Loop logo">
             </div>
         </div>
+        <!-- Edit the first group, then mirror its seven-photo order in both aria-hidden groups for a seamless loop. -->
         <div class="photo-marquee" role="region" aria-label="Club photos">
             <div class="photo-window">
                 <div class="photo-track" id="photoTrack">
                     <div class="photo-group">
-                        <img class="photo-image" src="assets/images/IMG_0821.jpg" alt="Girls Who Code members gathered for a club event" loading="lazy" decoding="async">
-                        <img class="photo-image" src="assets/images/IMG_0828.jpg" alt="Members at a GHC event" loading="lazy" decoding="async">
-                        <img class="photo-image" src="assets/images/IMG_0838.jpg" alt="Girls Who Code members visiting Atomic Object" loading="lazy" decoding="async">
-                        <img class="photo-image" src="assets/images/IMG_0849.jpg" alt="Members at an MCWT event" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0821.jpg" alt="Girls Who Code members gathered for a club event" loading="eager" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0824.jpg" alt="Girls Who Code members at a club gathering" loading="eager" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0828.jpg" alt="Members at a GHC event" loading="eager" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0833.jpg" alt="Members sharing Girls Who Code at a campus outreach table" loading="eager" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0838.jpg" alt="Girls Who Code members visiting Atomic Object" loading="eager" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0843.jpg" alt="Members at a professional networking event" loading="eager" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0849.jpg" alt="Members at an MCWT event" loading="eager" decoding="async">
                     </div>
                     <div class="photo-group" aria-hidden="true">
                         <img class="photo-image" src="assets/images/IMG_0821.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0824.jpg" alt="" loading="lazy" decoding="async">
                         <img class="photo-image" src="assets/images/IMG_0828.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0833.jpg" alt="" loading="lazy" decoding="async">
                         <img class="photo-image" src="assets/images/IMG_0838.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0843.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0849.jpg" alt="" loading="lazy" decoding="async">
+                    </div>
+                    <div class="photo-group" aria-hidden="true">
+                        <img class="photo-image" src="assets/images/IMG_0821.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0824.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0828.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0833.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0838.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0843.jpg" alt="" loading="lazy" decoding="async">
                         <img class="photo-image" src="assets/images/IMG_0849.jpg" alt="" loading="lazy" decoding="async">
                     </div>
                 </div>
@@ -77,7 +95,7 @@
         <p class="hero-pattern" aria-hidden="true">10110 01001 11010 00101 10110 01001 11010 00101</p>
     </section>
 
-    <!-- About Section -->
+    <!-- Update the mission and activity copy in this section. -->
     <section id="about" class="about">
         <div class="container">
             <div class="section-header">
@@ -104,7 +122,7 @@
         </div>
     </section>
 
-    <!-- Events Section -->
+    <!-- Replace the placeholder event copy with the next confirmed gathering. -->
     <section id="events" class="events">
         <div class="container">
             <div class="section-header">
@@ -123,6 +141,7 @@
         </div>
     </section>
 
+    <!-- Replace this placeholder with current leadership bios, photos, and application details when ready. -->
     <section id="leadership" class="leadership">
         <div class="container">
             <div class="section-header">
@@ -138,7 +157,7 @@
         </div>
     </section>
 
-    <!-- Gallery Section -->
+    <!-- Add approved project photos and stories to this section as highlights become available. -->
     <section id="highlights" class="gallery">
         <div class="container">
             <div class="section-header">
@@ -149,7 +168,7 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Update the interest-form URL here as well as in the header and hero buttons. -->
     <section id="contact" class="contact">
         <div class="container">
             <div class="contact-content">
@@ -167,7 +186,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Keep footer section links and social URLs consistent with the header and hero. -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">

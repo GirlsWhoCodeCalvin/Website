@@ -6,6 +6,7 @@
 }
 
 :root {
+    /* Update these shared tokens to change the site-wide brand palette. */
     --primary-color: #8c2131;
     --secondary-color: #0169e1;
     --accent-color: #f3cd00;
@@ -50,6 +51,7 @@ body {
     transition: all 0.3s ease;
 }
 
+/* The repeating radial gradient creates the scalloped lower edge of the white menu. */
 .navbar::after {
     content: "";
     position: absolute;
@@ -213,6 +215,7 @@ body {
     letter-spacing: -0.045em;
 }
 
+/* These spans share one grid cell; their text widths and delays are set in index.html. */
 .hero-title .type {
     grid-area: 1 / 1;
     justify-self: start;
@@ -351,10 +354,11 @@ body {
     width: 100%;
 }
 
+/* All three groups must contain the same photos in the same order. The animation shifts by one group. */
 .photo-track {
     display: flex;
     width: max-content;
-    animation: photo-scroll 30s linear infinite;
+    animation: photo-scroll 52.5s linear infinite;
 }
 
 .photo-group {
@@ -368,13 +372,15 @@ body {
     display: block;
     flex: 0 0 auto;
     width: clamp(210px, 22vw, 280px);
+    /* Use similarly wide photos to avoid cropping important details with object-fit: cover. */
     aspect-ratio: 34 / 23;
     border-radius: 22px;
     object-fit: cover;
 }
 
+/* Three equal groups let one group scroll away while the remaining groups cover wide screens. */
 @keyframes photo-scroll {
-    to { transform: translateX(-50%); }
+    to { transform: translateX(-33.3333333333%); }
 }
 
 .btn {
@@ -424,7 +430,7 @@ body {
     transform: translateY(-2px);
 }
 
-/* Section Styles */
+/* Shared section spacing and headings */
 section {
     padding: clamp(64px, 8vw, 104px) 0;
 }
@@ -451,7 +457,7 @@ section {
     margin: 0 auto;
 }
 
-/* About Section */
+/* Main content section backgrounds and cards */
 .about {
     background: var(--pink);
 }
@@ -709,7 +715,7 @@ section {
     color: rgba(255, 255, 255, 0.6);
 }
 
-/* Responsive Design */
+/* Tablet and phone layout adjustments */
 @media (max-width: 768px) {
     .hamburger {
         display: flex;
@@ -825,6 +831,7 @@ section {
     }
 }
 
+/* Keep the content visible without motion for visitors who request reduced animation. */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;

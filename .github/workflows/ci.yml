@@ -1,5 +1,6 @@
 name: CI
 
+# Lightweight pull-request and main-branch checks; add automated tests here as the site grows.
 on:
   pull_request:
     branches: [main]
