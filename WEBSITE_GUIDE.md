@@ -10,7 +10,8 @@ This guide is a practical walkthrough for future site maintainers. The project i
 | `styles.css` | Brand colors, typography, layout, responsive behavior, and animations |
 | `script.js` | Mobile menu, smooth scrolling, active navigation, and fade-in behavior |
 | `assets/Calvin_logo.png` | Logo shown in the navigation bar |
-| `assets/GWC_Calvin_Logo.png` | Girls Who Code mark used in the hero and other sections |
+| `assets/GWC_Calvin_Logo.png` | Transparent Girls Who Code mark used in the hero and leadership placeholder |
+| `assets/GWC_Calvin_profile.jpeg` | Gradient-background profile logo shown in a circular footer frame |
 | `assets/images/` | Club and event photos |
 | `.github/workflows/ci.yml` | Checks required files and JavaScript syntax |
 | `.github/workflows/static.yml` | Publishes the site to GitHub Pages from `main` |
@@ -19,7 +20,7 @@ This guide is a practical walkthrough for future site maintainers. The project i
 
 The page is written top to bottom in the order visitors see it:
 
-1. **Navigation:** The header links point to section IDs such as `#events`. If you rename an ID or add a section, update the header links, footer links, and the section's `id` together.
+1. **Navigation:** The header links point to section IDs such as `#events` and `#contact`. The header's Get involved link jumps to the on-page Get involved section, where visitors can open the interest form. If you rename an ID or add a section, update the header links, footer links, and the section's `id` together.
 2. **Hero:** Change the main heading, description, calls to action, and hero logo here. The three animated heading phrases each have a `--n` character count and animation delay; keep the accessible `aria-label` in sync with their text.
 3. **Photo strip:** See [Updating the photo strip](#updating-the-photo-strip) below.
 4. **About, Events, Leadership, and Highlights:** Edit the visible copy in each section. Events, Leadership, and Highlights still have placeholder content; replace it with details that have been confirmed by the club.
@@ -27,7 +28,7 @@ The page is written top to bottom in the order visitors see it:
 
 ### Forms and social accounts
 
-- The interest form URL is repeated in the header, hero, and Get involved section. Update all three when the form changes.
+- The header's Get involved link points to the on-page section. The interest form URL is in the hero and Get involved section; update both when the form changes.
 - The mentorship form URL is in the hero.
 - Icon-only social links appear below the hero buttons and again in the footer. Update both sets when an account changes; their `aria-label` and `title` values provide accessible names and hover labels.
 - The LinkedIn icon links to the public organization Page. If you add the member Group later, label it separately because both destinations use the same LinkedIn logo.
@@ -51,7 +52,7 @@ The animation moves one group each cycle. With three groups, `@keyframes photo-s
 
 ## Interactive behavior (`script.js`)
 
-- The mobile menu uses the `hamburger` and `navMenu` IDs from `index.html`; its open state is the `.active` class styled in `styles.css`.
+- The mobile menu uses the `hamburger` and `navMenu` IDs from `index.html`; its open state is the `.active` class styled in `styles.css`. On phones, it drops down below the header rather than sliding in from the side.
 - `FIXED_HEADER_OFFSET` controls how far the page stops below the fixed navigation after an in-page link is clicked.
 - `NAVBAR_SCROLL_THRESHOLD` controls when the navigation shadow changes.
 - `ACTIVE_SECTION_OFFSET` controls when the matching navigation link becomes active while scrolling.
