@@ -11,7 +11,8 @@ This guide is a practical walkthrough for future site maintainers. The project i
 | `script.js` | Mobile menu, smooth scrolling, active navigation, and fade-in behavior |
 | `assets/Calvin_logo.png` | Logo shown in the navigation bar |
 | `assets/GWC_Calvin_Logo.png` | Transparent Girls Who Code mark used in the hero and leadership placeholder |
-| `assets/GWC_Calvin_profile.jpeg` | Gradient-background profile logo shown in a circular footer frame |
+| `assets/GWC_Calvin_profile.jpeg` | Gradient-background profile logo shown in the circular footer frame |
+| `assets/GWC_Calvin_profile_favicon.png` | Circular, transparent favicon made from the gradient-background profile logo |
 | `assets/images/` | Club and event photos |
 | `.github/workflows/ci.yml` | Checks required files and JavaScript syntax |
 | `.github/workflows/static.yml` | Publishes the site to GitHub Pages from `main` |
