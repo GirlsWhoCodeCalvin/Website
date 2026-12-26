@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify core files
+        run: test -f index.html && test -f styles.css && test -f script.js
+
+      - name: Check JS syntax
+        run: node --check script.js
+
+      - name: Post-merge confirmation
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: echo "main updated at ${{ github.sha }}"
