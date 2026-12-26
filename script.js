@@ -64,26 +64,6 @@ window.addEventListener('scroll', () => {
     });
 });
 
-// Form submission handler
-const contactForm = document.getElementById('contactForm');
-if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        // Get form values
-        const name = document.getElementById('name').value;
-        const email = document.getElementById('email').value;
-        const message = document.getElementById('message').value;
-        
-        // Here you would typically send the form data to a server
-        // For now, we'll just show an alert
-        alert(`Thank you, ${name}! Your message has been received. We'll get back to you at ${email} soon!`);
-        
-        // Reset form
-        contactForm.reset();
-    });
-}
-
 // Intersection Observer for fade-in animations
 const observerOptions = {
     threshold: 0.1,

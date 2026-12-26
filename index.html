@@ -7,60 +7,91 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400..700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
             <div class="nav-wrapper">
-                <div class="logo">
-                    <img src="GWC COLLEGE LOOP LOGO.png" alt="GWC College Loop Logo" class="logo-img">
-                    <span class="logo-text">Girls Who Code</span>
-                </div>
+                <a class="logo" href="#home">
+                    <img src="assets/Calvin_logo.png" alt="Calvin and Girls Who Code College Loop" class="logo-img">
+                </a>
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
                     <li><a href="#events" class="nav-link">Events</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#leadership" class="nav-link">Leadership</a></li>
+                    <li><a href="#highlights" class="nav-link">Highlights</a></li>
+                    <li><a href="https://forms.gle/5kvFtvhfkZ2du5wGA" class="nav-link nav-cta" target="_blank" rel="noopener noreferrer">Get involved</a></li>
                 </ul>
-                <div class="hamburger" id="hamburger">
+                <button class="hamburger" id="hamburger" type="button" aria-label="Toggle navigation" aria-controls="navMenu">
                     <span></span>
                     <span></span>
                     <span></span>
-                </div>
+                </button>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container">
+    <section id="home" class="hero ombre">
+        <div class="container hero-layout">
             <div class="hero-content">
-                <h1 class="hero-title">Girls Who Code</h1>
-                <h2 class="hero-subtitle">Calvin University College Loop</h2>
-                <p class="hero-description">Empowering women in technology through community, coding, and collaboration</p>
+                <h1 class="hero-title" aria-label="Hello, world. Welcome to GWC. You belong here.">
+                    <span class="type" style="--n: 13ch; animation-delay: 0s;" aria-hidden="true">Hello, world.</span>
+                    <span class="type" style="--n: 15ch; animation-delay: 6s;" aria-hidden="true">Welcome to GWC.</span>
+                    <span class="type" style="--n: 16ch; animation-delay: 12s;" aria-hidden="true">You belong here.</span>
+                </h1>
+                <p class="hero-description">A community for women in tech at Calvin. Beginners welcome.</p>
                 <div class="hero-buttons">
-                    <a href="#about" class="btn btn-primary">Learn More</a>
-                    <a href="#contact" class="btn btn-secondary">Get Involved</a>
+                    <a href="https://forms.gle/5kvFtvhfkZ2du5wGA" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Join our community <span aria-hidden="true">&rarr;</span></a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfftr6dTiuZcfCXusJnc1z7BMowmmhdTu2SxmAebA8ToCRY6g/viewform" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Mentorship form <span aria-hidden="true">&rarr;</span></a>
+                </div>
+                <nav class="social-links hero-social-links" aria-label="Social media">
+                    <a class="social-link" href="https://www.instagram.com/gwc.calvin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a class="social-link" href="https://www.linkedin.com/company/girls-who-code-calvin/" target="_blank" rel="noopener noreferrer">LinkedIn page</a>
+                    <a class="social-link" href="https://www.linkedin.com/groups/13357209/" target="_blank" rel="noopener noreferrer">LinkedIn group</a>
+                </nav>
+            </div>
+            <div class="hero-art">
+                <img src="assets/GWC_Calvin_Logo.png" alt="Girls Who Code Calvin College Loop logo">
+            </div>
+        </div>
+        <div class="photo-marquee" role="region" aria-label="Club photos">
+            <div class="photo-window">
+                <div class="photo-track" id="photoTrack">
+                    <div class="photo-group">
+                        <img class="photo-image" src="assets/images/IMG_0821.jpg" alt="Girls Who Code members gathered for a club event" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0828.jpg" alt="Members at a GHC event" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0838.jpg" alt="Girls Who Code members visiting Atomic Object" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0849.jpg" alt="Members at an MCWT event" loading="lazy" decoding="async">
+                    </div>
+                    <div class="photo-group" aria-hidden="true">
+                        <img class="photo-image" src="assets/images/IMG_0821.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0828.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0838.jpg" alt="" loading="lazy" decoding="async">
+                        <img class="photo-image" src="assets/images/IMG_0849.jpg" alt="" loading="lazy" decoding="async">
+                    </div>
                 </div>
             </div>
         </div>
+        <p class="hero-pattern" aria-hidden="true">10110 01001 11010 00101 10110 01001 11010 00101</p>
     </section>
 
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">About Us</h2>
-                <p class="section-subtitle">Building a community of women in tech at Calvin University</p>
+                <p class="section-kicker">Learn, build, belong</p>
+                <h2 class="section-title">A community for women in tech</h2>
+                <p class="section-subtitle">We make space to explore computer science, support one another, and grow together at Calvin University.</p>
             </div>
             <div class="about-content">
                 <div class="about-text">
-                    <h3>Our Mission</h3>
+                    <h3>Our mission</h3>
                     <p>Girls Who Code College Loop at Calvin University is dedicated to closing the gender gap in technology. We provide a supportive community where women can learn, grow, and excel in computer science and related fields.</p>
-                    <h3>What We Do</h3>
+                </div>
+                <div class="about-text">
+                    <h3>What we do</h3>
                     <ul class="feature-list">
                         <li>Weekly coding workshops and tutorials</li>
                         <li>Networking events with industry professionals</li>
@@ -68,9 +99,6 @@
                         <li>Career development and mentorship opportunities</li>
                         <li>Community building and peer support</li>
                     </ul>
-                </div>
-                <div class="about-image">
-                    <img src="GWC College Loop Look 1 (4).jpeg" alt="GWC College Loop" class="about-img">
                 </div>
             </div>
         </div>
@@ -80,47 +108,43 @@
     <section id="events" class="events">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Events & Activities</h2>
-                <p class="section-subtitle">Join us for workshops, hackathons, and community events</p>
+                <p class="section-kicker">Make something together</p>
+                <h2 class="section-title">Upcoming events</h2>
+                <p class="section-subtitle">Workshops and community events are part of the loop. Details for our next gathering will be posted here.</p>
             </div>
-            <div class="events-grid">
-                <div class="event-card">
-                    <div class="event-icon">💻</div>
-                    <h3>Weekly Workshops</h3>
-                    <p>Join us every week for hands-on coding workshops covering various programming languages and technologies.</p>
+            <div class="event-card">
+                <div>
+                    <p class="event-label">Next gathering</p>
+                    <h3>Event details coming soon</h3>
+                    <p>Have a question about upcoming events? Send us a note and we will help you find out more.</p>
                 </div>
-                <div class="event-card">
-                    <div class="event-icon">🤝</div>
-                    <h3>Networking Events</h3>
-                    <p>Connect with industry professionals, alumni, and fellow students at our networking events.</p>
-                </div>
-                <div class="event-card">
-                    <div class="event-icon">🚀</div>
-                    <h3>Hackathons</h3>
-                    <p>Participate in exciting hackathons where you can build projects, learn new skills, and compete with peers.</p>
-                </div>
-                <div class="event-card">
-                    <div class="event-icon">👥</div>
-                    <h3>Study Groups</h3>
-                    <p>Collaborate with other members in study groups to tackle challenging coursework and projects together.</p>
-                </div>
+                <a class="btn btn-secondary" href="mailto:gwc@calvin.edu?subject=Girls%20Who%20Code%20events">Ask about events <span aria-hidden="true">&rarr;</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="leadership" class="leadership">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-kicker">Grow with us</p>
+                <h2 class="section-title">Leadership and mentorship</h2>
+                <p class="section-subtitle">Interested in helping shape our community or finding a mentor? Get in touch to learn about opportunities.</p>
+            </div>
+            <div class="leadership-card">
+                <img src="assets/GWC_Calvin_Logo.png" alt="" class="leadership-mark">
+                <p>Leadership team details and mentorship opportunities will be shared here.</p>
+                <a class="btn btn-secondary" href="mailto:gwc@calvin.edu?subject=Leadership%20and%20mentorship">Ask about opportunities <span aria-hidden="true">&rarr;</span></a>
             </div>
         </div>
     </section>
 
     <!-- Gallery Section -->
-    <section class="gallery">
+    <section id="highlights" class="gallery">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Our Community</h2>
-            </div>
-            <div class="gallery-grid">
-                <div class="gallery-item">
-                    <img src="GWC SPREAD.jpeg" alt="GWC Community" class="gallery-img">
-                </div>
-                <div class="gallery-item">
-                    <img src="GWC College Loop (1).png" alt="GWC College Loop" class="gallery-img">
-                </div>
+                <p class="section-kicker">Calvin to code</p>
+                <h2 class="section-title">Community highlights</h2>
+                <p class="section-subtitle">We are gathering photos and stories from our community. Check back as new highlights are added.</p>
             </div>
         </div>
     </section>
@@ -128,42 +152,16 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get Involved</h2>
-                <p class="section-subtitle">Join our community and start your journey in tech</p>
-            </div>
             <div class="contact-content">
                 <div class="contact-info">
-                    <h3>Connect With Us</h3>
-                    <p>Whether you're a beginner or an experienced coder, we welcome you to join our community!</p>
+                    <p class="section-kicker">Get involved</p>
+                    <h2 class="section-title">Your next chapter starts here.</h2>
+                    <p>Whether you are new to coding or already building projects, there is a place for you in our community.</p>
+                    <a class="btn btn-light" href="https://forms.gle/5kvFtvhfkZ2du5wGA" target="_blank" rel="noopener noreferrer">Fill out our interest form <span aria-hidden="true">&rarr;</span></a>
                     <div class="contact-details">
-                        <div class="contact-item">
-                            <span class="contact-icon">📍</span>
-                            <span>Calvin University</span>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-icon">📧</span>
-                            <span>gwc@calvin.edu</span>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-icon">💬</span>
-                            <span>Join our Discord/Slack</span>
-                        </div>
+                        <p><strong>Find us</strong><br>Calvin University</p>
+                        <p><strong>Say hello</strong><br><a href="mailto:gwc@calvin.edu">gwc@calvin.edu</a></p>
                     </div>
-                </div>
-                <div class="contact-form-wrapper">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
                 </div>
             </div>
         </div>
@@ -174,29 +172,30 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
-                    <img src="GWC COLLEGE LOOP LOGO.png" alt="GWC Logo" class="footer-logo-img">
+                    <img src="assets/GWC_Calvin_Logo.png" alt="" class="footer-logo-img">
                     <p>Girls Who Code<br>Calvin University College Loop</p>
                 </div>
                 <div class="footer-links">
-                    <h4>Quick Links</h4>
+                    <h4>Explore</h4>
                     <ul>
                         <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
                         <li><a href="#events">Events</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#leadership">Leadership</a></li>
+                        <li><a href="#highlights">Highlights</a></li>
                     </ul>
                 </div>
-                <div class="footer-social">
-                    <h4>Follow Us</h4>
-                    <div class="social-links">
-                        <a href="#" class="social-link">Instagram</a>
-                        <a href="#" class="social-link">LinkedIn</a>
-                        <a href="#" class="social-link">GitHub</a>
-                    </div>
+                <div class="footer-contact">
+                    <h4>Get in touch</h4>
+                    <a href="mailto:gwc@calvin.edu">gwc@calvin.edu</a>
+                    <nav class="social-links footer-social-links" aria-label="Social media">
+                        <a class="social-link" href="https://www.instagram.com/gwc.calvin/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a class="social-link" href="https://www.linkedin.com/company/girls-who-code-calvin/" target="_blank" rel="noopener noreferrer">LinkedIn page</a>
+                        <a class="social-link" href="https://www.linkedin.com/groups/13357209/" target="_blank" rel="noopener noreferrer">LinkedIn group</a>
+                    </nav>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Girls Who Code - Calvin University College Loop. All rights reserved.</p>
+                <p>&copy; 2026 Girls Who Code - Calvin University College Loop.</p>
             </div>
         </div>
     </footer>
