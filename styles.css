@@ -783,7 +783,9 @@ section {
         justify-content: center;
     }
 
+    /* Put the club mark above the headline on narrow screens. */
     .hero-art {
+        order: -1;
         width: min(100%, 400px);
     }
 
