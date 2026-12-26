@@ -295,21 +295,29 @@ body {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 40px;
-    padding: 7px 13px;
-    border: 1px solid var(--primary-color);
-    border-radius: 999px;
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
     color: var(--primary-color);
-    font-size: 0.9rem;
-    font-weight: 700;
     text-decoration: none;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition: color 0.2s ease, transform 0.2s ease;
 }
 
-.social-link:hover,
+.social-icon {
+    display: block;
+    width: 26px;
+    height: 26px;
+}
+
+.social-link:hover {
+    color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
 .social-link:focus-visible {
-    background: var(--primary-color);
-    color: var(--white);
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
 }
 
 .footer-social-links {
@@ -317,15 +325,11 @@ body {
 }
 
 .footer-social-links .social-link {
-    border-color: rgba(255, 255, 255, 0.55);
     color: rgba(255, 255, 255, 0.86);
 }
 
-.footer-social-links .social-link:hover,
-.footer-social-links .social-link:focus-visible {
-    border-color: var(--pink);
-    background: var(--pink);
-    color: var(--text-dark);
+.footer-social-links .social-link:hover {
+    color: var(--pink);
 }
 
 .hero-art {

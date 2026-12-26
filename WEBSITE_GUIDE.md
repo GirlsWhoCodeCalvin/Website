@@ -29,8 +29,8 @@ The page is written top to bottom in the order visitors see it:
 
 - The interest form URL is repeated in the header, hero, and Get involved section. Update all three when the form changes.
 - The mentorship form URL is in the hero.
-- Social links appear below the hero buttons and again in the footer. Update both sets when an account changes.
-- Keep the LinkedIn page and LinkedIn group as separate links: the page is the public-facing organization profile, while the group is for community discussion and member networking.
+- Icon-only social links appear below the hero buttons and again in the footer. Update both sets when an account changes; their `aria-label` and `title` values provide accessible names and hover labels.
+- The LinkedIn icon links to the public organization Page. If you add the member Group later, label it separately because both destinations use the same LinkedIn logo.
 
 ## Updating the photo strip
 
